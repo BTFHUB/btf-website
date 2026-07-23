@@ -1,0 +1,123 @@
+<header>
+    <nav>
+
+        <a href="/" class="brand">
+            <img src="/images/logo.png" alt="Business Tools Forge Logo" />
+
+            <span>Business Tools Forge</span>
+        </a>
+
+        <div class="links">
+            <a href="/">Accueil</a>
+            <a href="/services">Services</a>
+            <a href="/contact">Contact</a>
+        </div>
+
+    </nav>
+</header>
+
+<style>
+
+header{
+    
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+
+    background:rgba(255,255,255,.85);
+
+    border-bottom:1px solid #e5e7eb;
+}
+
+nav{
+    max-width:1200px;
+    margin:auto;
+    height:82px;
+    padding:0 30px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.brand{
+    display:flex;
+    align-items:center;
+    gap:18px;
+
+    text-decoration:none;
+    color:#111827;
+
+    font-size:32px;
+    font-weight:800;
+    letter-spacing:-1px;
+}
+
+.brand img{
+    height:68px;
+
+    transition:.2s;
+}
+
+.brand:hover img{
+
+    transform:scale(1.05);
+
+}
+
+.links{
+    display:flex;
+    gap:30px;
+}
+
+.links a{
+
+    position:relative;
+
+    text-decoration:none;
+
+    color:#4b5563;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    transition:.2s;
+
+}
+
+.links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    background:#2563eb;
+
+    transition:.2s;
+
+}
+
+.links a:hover{
+
+    color:#111827;
+
+}
+
+.links a:hover::after{
+
+    width:100%;
+
+}
+</style>
