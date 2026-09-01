@@ -19,8 +19,8 @@ import Layout from "../layouts/Layout.astro";
     </p>
 
     <p class="description">
-    Nous aidons les petites et moyennes entreprises à réduire les tâches manuelles, améliorer leurs 
-    processus et tirer davantage profit des outils qu'elles utilisent déjà.
+    <strong>Chaque entreprise a sa propre réalité. Nous prenons le temps de comprendre la vôtre afin 
+    de trouver des façons plus simples, efficaces et adaptées de travailler.</strong>
     </p>
 
     <div class="divider"></div>
@@ -28,67 +28,89 @@ import Layout from "../layouts/Layout.astro";
     <div class="features">
 
         <div class="feature">
+            <button class="feature-header" type="button">
+                <div class="icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="22" cy="22" r="10"/>
+                    <line x1="30" y1="30" x2="42" y2="42"/>
+                </svg>
+                </div>
 
-            <div class="icon">
-			<svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" fill="none" stroke="currentColor" stroke-width="2">
-    			<circle cx="22" cy="22" r="10"/>
-    			<line x1="30" y1="30" x2="42" y2="42"/>
-			</svg>
-			</div>
+                <h3>Nous analysons</h3>
 
-            <h3>Nous analysons</h3>
+                <span class="arrow">⌄</span>
 
-            <p>
-                Nous comprenons vos besoins,
-                vos défis et vos objectifs.
-            </p>
+            </button>
 
+            <div class="feature-content">
+                <p>
+                    Avant de proposer une solution, nous cherchons à comprendre comment
+                    votre entreprise fonctionne réellement. Nous examinons vos façons de
+                    travailler, vos outils, vos irritants et les tâches qui prennent
+                    inutilement du temps.
+                </p>
+            </div>
         </div>
 
         <div class="feature">
 
-            <div class="icon">
-			<svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" fill="none" stroke="currentColor" stroke-width="2">
-				<circle cx="26" cy="26" r="16"/>
-				<circle cx="26" cy="26" r="9"/>
-				<circle cx="26" cy="26" r="2"/>
-				<line x1="37" y1="15" x2="47" y2="5"/>
-				<polyline points="40,5 47,5 47,12"/>
-			</svg>
-			</div>
+            <button class="feature-header" type="button">
+                <div class="icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="26" cy="26" r="16"/>
+                    <circle cx="26" cy="26" r="9"/>
+                    <circle cx="26" cy="26" r="2"/>
+                    <line x1="37" y1="15" x2="47" y2="5"/>
+                    <polyline points="40,5 47,5 47,12"/>
+                </svg>
+                </div>
 
-            <h3>Nous sélectionnons</h3>
+                <h3>Nous sélectionnons</h3>
 
-            <p>
-                Nous trouvons les bons outils
-                adaptés à votre réalité.
-            </p>
+                <span class="arrow">⌄</span>
 
+            </button>
+
+            <div class="feature-content">
+                <p>
+                    Nous identifions les outils et les solutions qui répondent à vos
+                    besoins, votre budget et votre réalité. Notre objectif n'est pas de
+                    vous vendre une plateforme, mais de trouver ce qui fonctionne
+                    réellement pour vous.
+                </p>
+            </div>
         </div>
 
         <div class="feature">
+            <button class="feature-header" type="button">
+                <div class="icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M26 6 C36 6 46 16 46 26 C40 24 34 24 28 28 C24 34 24 40 26 46 C16 46 6 36 6 26 C6 16 16 6 26 6Z"/>
+                    <path d="M18 34 L10 42"/>
+                    <path d="M34 18 L42 10"/>
+                </svg>
+                </div>
 
-            <div class="icon">
-			<svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" fill="none" stroke="currentColor" stroke-width="2">
-				<path d="M26 6 C36 6 46 16 46 26 C40 24 34 24 28 28 C24 34 24 40 26 46 C16 46 6 36 6 26 C6 16 16 6 26 6Z"/>
-				<path d="M18 34 L10 42"/>
-				<path d="M34 18 L42 10"/>
-			</svg>
-			</div>
+                <h3>Nous développons</h3>
 
-            <h3>Nous développons</h3>
+                <span class="arrow">⌄</span>
 
-            <p>
-                Nous créons des solutions
-                sur mesure lorsque nécessaire.
-            </p>
+            </button>
 
+            <div class="feature-content">    
+                <p>
+                    Lorsque les solutions existantes ne répondent pas à vos besoins, nous
+                    pouvons créer des outils adaptés à votre entreprise. Applications,
+                    automatisations ou intégrations, nous développons seulement ce qui
+                    apporte une réelle valeur.
+                </p>
+            </div>
         </div>
 
     </div>
 
     <a class="button-primary" href="/contact">
-        Planifier une rencontre
+        Parlons de votre entreprise
     </a>
 
 </section>
@@ -114,7 +136,7 @@ import Layout from "../layouts/Layout.astro";
 }
 
 .welcome p{
-    color:#2563eb;
+    color:var(--btf-primary);
     font-weight:700;
     letter-spacing:3px;
     margin:0;
@@ -124,26 +146,28 @@ import Layout from "../layouts/Layout.astro";
     width:120px;
     height:2px;
     background:#dbeafe;
+    
 }
 
 h1{
     font-size:72px;
     margin:0;
-    color:#1f2937;
+    color:#9ca3af;
+    
 }
 
 .subtitle{
     font-size:28px;
-    margin-top:30px;
-    color:#4b5563;
+    margin-top:70px;
+    color:var(--btf-text);
 }
 
 .description{
-    max-width:800px;
+    max-width:700px;
     margin:0 auto;
-    color:#6b7280;
+    color:var(--btf-dark);
     font-size:19px;
-    line-height:1.7;
+    line-height:1.5;
 }
 
 .divider{
@@ -159,21 +183,59 @@ h1{
     grid-template-columns:repeat(3,1fr);
     gap:50px;
     margin-top:50px;
+    align-items:start;
+    min-height:430px;
 }
 
 .feature{
-    padding:20px;
+    background:white;
+    border:1px solid var(--btf-border);
+    border-radius:16px;
+    overflow:hidden;
+    transition:all .25s ease;
+    height:auto;
+}
+
+.feature:hover{
+    border-color:#bfdbfe;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.feature-header{
+    width:100%;
+    background:none;
+    border:none;
+    padding:25px 20px;
+    cursor:pointer;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    color:var(--btf-dark);
 }
 
 .icon{
-    font-size:52px;
-    margin-bottom:20px;
+    margin-bottom:18px;
 }
 
 .feature h3{
     font-size:28px;
-    margin-bottom:15px;
-    color:var(--btf-dark);
+    margin:0;
+    max-width:180px;
+}
+
+.feature-content{
+    max-height:0;
+    overflow:hidden;
+    transition:max-height .3s ease;
+}
+
+.feature-content p{
+    margin:0;
+    padding:0 30px 30px;
+    color:var(--btf-text);
+    line-height:1.7;
 }
 
 .feature p{
@@ -183,6 +245,24 @@ h1{
 
 .hero .button-primary{
     margin-top:60px;
+}
+
+.feature:hover .feature-content{
+    max-height:300px;
+}
+
+.arrow{
+    display:block;
+    margin-top:10px;
+    font-size:28px;
+    line-height:1;
+    font-weight:700;
+    color:var(--btf-primary);
+    transition:transform .25s ease;
+}
+
+.feature:hover .arrow{
+    transform:rotate(180deg);
 }
 
 @media (max-width: 768px){
@@ -215,6 +295,14 @@ h1{
 
     .line{
         width:50px;
+    }
+
+    .feature-content{
+        max-height:300px;
+    }
+
+    .arrow{
+        transform:rotate(180deg);
     }
 
 }

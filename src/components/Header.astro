@@ -13,6 +13,12 @@
             <a href="/contact">Contact</a>
         </div>
 
+        <button class="menu-toggle" aria-label="Ouvrir le menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
     </nav>
 </header>
 
@@ -24,7 +30,7 @@ header{
     z-index:1000;
     backdrop-filter:blur(12px);
     -webkit-backdrop-filter:blur(12px);
-    background:rgba(255,255,255,.85);
+    background:var(--btf-surface);
     border-bottom:1px solid var(--btf-border);
 }
 
@@ -98,14 +104,82 @@ nav{
         padding:0 20px;
     }
 
+    .menu-toggle{
+        display:flex;
+
+        position:absolute;
+        right:20px;
+
+        width:46px;
+        height:46px;
+
+        border-radius:50%;
+        border:1px solid #dbeafe;
+
+        background:white;
+
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+        gap:5px;
+
+        cursor:pointer;
+    }
+
+    .menu-toggle span{
+        width:20px;
+        height:2px;
+        background:var(--btf-dark);
+        border-radius:2px;
+    }
+
+    .links{
+        display:none;
+
+        position:absolute;
+        top:82px;
+        right:20px;
+
+        flex-direction:column;
+        gap:0;
+
+        background:white;
+        border:1px solid var(--btf-border);
+        border-radius:14px;
+
+        padding:10px;
+
+        box-shadow:0 10px 30px rgba(0,0,0,.12);
+    }
+
+    .links.mobile-open{
+        display:flex;
+    }
+
+    .links a{
+        padding:12px 25px;
+        font-size:17px;
+    }
+
+    .links a::after{
+        display:none;
+    }
+
     .brand{
+        position:absolute;
+        left:calc(50% - 20px);
+        transform:translateX(-50%);
+
+        display:flex;
+        align-items:center;
         gap:10px;
+
         font-size:20px;
-        letter-spacing:-0.5px;
+        white-space:nowrap;
     }
 
     .brand img{
-        height:48px;
+        height:52px;
     }
 
     .links{
@@ -119,3 +193,18 @@ nav{
 }
 
 </style>
+
+<script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const links = document.querySelector(".links");
+
+    menuToggle?.addEventListener("click", () => {
+        links?.classList.toggle("mobile-open");
+    });
+
+    links?.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+            links.classList.remove("mobile-open");
+        });
+    });
+</script>
