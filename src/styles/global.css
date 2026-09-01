@@ -1,0 +1,77 @@
+:root {
+    /* Couleurs BTF */
+    --btf-primary: #2563eb;
+    --btf-primary-dark: #1d4ed8;
+
+    --btf-dark: #1f2937;
+    --btf-text: #4b5563;
+    --btf-muted: #6b7280;
+
+    --btf-background: #eef2f7;
+    --btf-surface: #ffffff;
+    --btf-border: #e5e7eb;
+
+    /* Espacements */
+    --btf-section-spacing: 80px;
+    --btf-content-width: 1200px;
+
+    /* Coins */
+    --btf-radius-card: 18px;
+    --btf-radius-button: 10px;
+
+    /* Ombres */
+    --btf-shadow-card: 0 10px 30px rgba(0, 0, 0, 0.06);
+    --btf-shadow-hover: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+.container {
+    width: min(100% - 60px, var(--btf-content-width));
+    margin: 0 auto;
+}
+
+/* Sections */
+.section {
+    padding: var(--btf-section-spacing) 0;
+}
+
+/* Titres de section */
+.section-title {
+    color: var(--btf-dark);
+    font-size: 52px;
+    text-align: center;
+    margin: 0 0 20px;
+}
+
+/* Introduction de section */
+.section-intro {
+    max-width: 900px;
+    margin: 0 auto 60px;
+    text-align: center;
+    color: var(--btf-muted);
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+/* Cartes */
+.card {
+    background: var(--btf-surface);
+    border-radius: var(--btf-radius-card);
+    box-shadow: var(--btf-shadow-card);
+}
+
+/* Bouton principal */
+.button-primary {
+    display: inline-block;
+    background: var(--btf-primary);
+    color: white;
+    text-decoration: none;
+    padding: 18px 40px;
+    border-radius: var(--btf-radius-button);
+    font-size: 20px;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+.button-primary:hover {
+    background: var(--btf-primary-dark);
+}

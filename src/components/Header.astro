@@ -19,17 +19,13 @@
 <style>
 
 header{
-    
     position:sticky;
     top:0;
     z-index:1000;
-
     backdrop-filter:blur(12px);
     -webkit-backdrop-filter:blur(12px);
-
     background:rgba(255,255,255,.85);
-
-    border-bottom:1px solid #e5e7eb;
+    border-bottom:1px solid var(--btf-border);
 }
 
 nav{
@@ -37,7 +33,6 @@ nav{
     margin:auto;
     height:82px;
     padding:0 30px;
-
     display:flex;
     justify-content:space-between;
     align-items:center;
@@ -47,10 +42,8 @@ nav{
     display:flex;
     align-items:center;
     gap:18px;
-
     text-decoration:none;
-    color:#111827;
-
+    color:var(--btf-dark);  
     font-size:32px;
     font-weight:800;
     letter-spacing:-1px;
@@ -58,14 +51,11 @@ nav{
 
 .brand img{
     height:68px;
-
     transition:.2s;
 }
 
 .brand:hover img{
-
     transform:scale(1.05);
-
 }
 
 .links{
@@ -74,50 +64,58 @@ nav{
 }
 
 .links a{
-
     position:relative;
-
     text-decoration:none;
-
-    color:#4b5563;
-
+    color:var(--btf-text);
     font-size:17px;
-
     font-weight:600;
-
     transition:.2s;
-
 }
 
 .links a::after{
-
     content:"";
-
     position:absolute;
-
     left:0;
-
     bottom:-8px;
-
     width:0;
-
     height:2px;
-
-    background:#2563eb;
-
+    background:var(--btf-primary);
     transition:.2s;
-
 }
 
 .links a:hover{
-
-    color:#111827;
-
+    color:var(--btf-dark);
 }
 
 .links a:hover::after{
-
     width:100%;
+}
+
+@media (max-width: 768px){
+
+    nav{
+        height:70px;
+        padding:0 20px;
+    }
+
+    .brand{
+        gap:10px;
+        font-size:20px;
+        letter-spacing:-0.5px;
+    }
+
+    .brand img{
+        height:48px;
+    }
+
+    .links{
+        gap:15px;
+    }
+
+    .links a{
+        font-size:14px;
+    }
 
 }
+
 </style>
